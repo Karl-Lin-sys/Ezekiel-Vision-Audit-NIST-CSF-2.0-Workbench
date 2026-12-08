@@ -1,0 +1,6 @@
+{
+  "name": "Ezekiel Vision Audit & NIST CSF 2.0 Workbench",
+  "description": "Peer-reviewed technical audit, official-doc Python Big-O reference implementation, bias mitigation analysis, and NIST CSF 2.0 engineering workbench with Canadian-English plain-language explanations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
